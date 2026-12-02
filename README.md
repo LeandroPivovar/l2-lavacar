@@ -31,5 +31,5 @@ Todas as fotos são do perfil da L2 no Google Maps. Confirmar o uso e pedir os o
 
 ## Direção visual (Taste)
 
-*Piso verde-limão*: preto e o verde-limão do box de lavagem, títulos em Barlow Semi Condensed. A localização dentro do Carrefour vira o argumento principal.
+*Vermelho L2*: preto e vermelho, a cor principal da marca, títulos em Barlow Semi Condensed. A localização dentro do Carrefour vira o argumento principal.
 Hero no padrão obrigatório Aroe.
